@@ -50,18 +50,28 @@ I like following a sensor reading all the way from the board to the dashboard. A
   TypeScript · JavaScript · Go · Python · C++ · HTML · CSS
 </p>
 
+<h3 align="center">Fullstack development</h3>
+
+<p align="center">
+  <strong>Real-time dashboards</strong> · Socket.IO updates · Interactive maps with Leaflet<br />
+  <strong>Progressive web apps</strong> · Service workers · Offline storage with Dexie and IndexedDB<br />
+  <strong>API integration</strong> · REST APIs · Request validation with Zod · File uploads with Multer
+</p>
+
 <h3 align="center">Frontend &amp; UI</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,vite,tailwind" alt="" /><br />
-  React · Vite · Tailwind CSS · React Router · TanStack Query<br />shadcn/ui · Framer Motion · Leaflet
+  React · Vite · Tailwind CSS · React Router · TanStack Query<br />
+  shadcn/ui · Framer Motion · Lucide · Workbox
 </p>
 
 <h3 align="center">Backend &amp; APIs</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,express,prisma" alt="" /><br />
-  Node.js · Express.js · Prisma · Socket.IO · Zod · JWT
+  Node.js · Express.js · Prisma · Socket.IO · Nodemailer<br />
+  Google OAuth · JWT · bcrypt.js · Helmet · Rate limiting
 </p>
 
 <h3 align="center">Databases &amp; cloud services</h3>
@@ -89,14 +99,28 @@ I like following a sensor reading all the way from the board to the dashboard. A
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,ubuntu" alt="" /><br />
-  Git · GitHub · GitHub Actions · Docker · Linux · Ubuntu
+  Git · GitHub · Docker · Docker Compose · Docker Buildx · Linux · Ubuntu
 </p>
 
-<h3 align="center">Testing &amp; developer tools</h3>
+<h3 align="center">CI/CD &amp; cloud deployment</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,npm" alt="" /><br />
-  VS Code · npm · ESLint · Prettier · pytest · pytest-cov
+  <strong>GitHub Actions</strong> · Automated type checks · Application builds · Docker image builds<br />
+  <strong>Firebase Hosting</strong> · Pull request previews · Deployment on merge<br />
+  <strong>Render</strong> · Web service configuration with YAML
+</p>
+
+<h3 align="center">Developer tooling &amp; releases</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,npm,pnpm" alt="" /><br />
+  VS Code · npm · pnpm · CLI development · Package publishing · Release automation
+</p>
+
+<h3 align="center">Testing &amp; code quality</h3>
+
+<p align="center">
+  ESLint · Prettier · TypeScript type checking · pytest · Coverage reports with pytest-cov
 </p>
 
 <h3 align="center">AI development tools</h3>
