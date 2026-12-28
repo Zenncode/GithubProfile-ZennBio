@@ -98,15 +98,20 @@ I’m especially interested in real-time dashboards. When a connection drops, I 
   <img src="https://cdn.simpleicons.org/pytest" width="46" height="46" alt="pytest" />
 </p>
 
-<h3 align="center">AI Providers</h3>
+<h3 align="center">AI Tools</h3>
 
 <p align="center">
-  <img src="./assets/ai/openai.svg" width="46" height="46" alt="OpenAI" title="OpenAI" />&nbsp;
-  <img src="https://cdn.simpleicons.org/anthropic/CC785C" width="46" height="46" alt="Anthropic" title="Anthropic" />&nbsp;
-  <img src="https://cdn.simpleicons.org/google" width="46" height="46" alt="Google" title="Google" />&nbsp;
-  <img src="./assets/ai/xai.svg" width="46" height="46" alt="xAI" title="xAI" />&nbsp;
-  <img src="./assets/ai/deepseek.svg" width="46" height="46" alt="DeepSeek" title="DeepSeek" />&nbsp;
-  <img src="./assets/ai/manus.svg" width="46" height="46" alt="Manus AI" title="Manus AI" />
+  <img src="./assets/ai/openai.svg" width="46" height="46" alt="ChatGPT" title="ChatGPT" />&nbsp;
+  <img src="https://cdn.simpleicons.org/claude" width="46" height="46" alt="Claude" title="Claude" />&nbsp;
+  <img src="https://cdn.simpleicons.org/opencode/888888" width="46" height="46" alt="OpenCode" title="OpenCode" />&nbsp;
+  <img src="https://cdn.simpleicons.org/googlegemini" width="46" height="46" alt="Gemini" title="Gemini" />
+</p>
+
+<p align="center">
+  <img src="./assets/ai/grok.svg" width="46" height="46" alt="Grok" title="Grok" />&nbsp;
+  <img src="./assets/ai/manus.svg" width="46" height="46" alt="Manus AI" title="Manus AI" />&nbsp;
+  <img src="https://cdn.simpleicons.org/meta" width="46" height="46" alt="Meta" title="Meta" />&nbsp;
+  <img src="./assets/ai/deepseek.svg" width="46" height="46" alt="DeepSeek" title="DeepSeek" />
 </p>
 
 ## Current focus
