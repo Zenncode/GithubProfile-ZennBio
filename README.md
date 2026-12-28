@@ -104,7 +104,9 @@ I’m especially interested in real-time dashboards. When a connection drops, I 
   <img src="./assets/ai/openai.svg" width="46" height="46" alt="OpenAI" title="OpenAI" />&nbsp;
   <img src="https://cdn.simpleicons.org/anthropic/CC785C" width="46" height="46" alt="Anthropic" title="Anthropic" />&nbsp;
   <img src="https://cdn.simpleicons.org/google" width="46" height="46" alt="Google" title="Google" />&nbsp;
-  <img src="./assets/ai/xai.svg" width="46" height="46" alt="xAI" title="xAI" />
+  <img src="./assets/ai/xai.svg" width="46" height="46" alt="xAI" title="xAI" />&nbsp;
+  <img src="./assets/ai/deepseek.svg" width="46" height="46" alt="DeepSeek" title="DeepSeek" />&nbsp;
+  <img src="./assets/ai/manus.svg" width="46" height="46" alt="Manus AI" title="Manus AI" />
 </p>
 
 ## Current focus
