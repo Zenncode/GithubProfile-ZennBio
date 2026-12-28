@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <img src="./zenncode.png" width="100%" alt="ZennCode" />
 </p>
 
@@ -37,50 +37,88 @@ A form submission is a good example. What happens if someone taps **Save** twice
   <img width="75%" src="https://streak-stats.demolab.com/?user=Zenncode&amp;theme=tokyonight&amp;hide_border=true" alt="ZennCode’s total contributions, current streak and longest streak" />
 </p>
 
-## Tech stack
+<h2 align="center">Tech stack</h2>
 
-<img src="./assets/stack.svg" width="100%" alt="From interface to deployment with React, Node.js, PostgreSQL and Docker" />
+<p align="center">
+  <img src="./assets/stack.svg" width="100%" alt="From interface to deployment with React, Node.js, PostgreSQL and Docker" />
+</p>
 
-### Languages &amp; web fundamentals
+<h3 align="center">Languages &amp; web fundamentals</h3>
 
-![TypeScript, JavaScript, Go, HTML and CSS](https://skillicons.dev/icons?i=ts,js,go,html,css)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,go,py,cpp,html,css" alt="" /><br />
+  TypeScript · JavaScript · Go · Python · C++ · HTML · CSS
+</p>
 
-TypeScript · JavaScript · Go · HTML · CSS
+<h3 align="center">Frontend &amp; UI</h3>
 
-### Frontend
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind" alt="" /><br />
+  React · Vite · Tailwind CSS · React Router · TanStack Query<br />shadcn/ui · Framer Motion · Leaflet
+</p>
 
-![React and Tailwind CSS](https://skillicons.dev/icons?i=react,tailwind)
+<h3 align="center">Backend &amp; APIs</h3>
 
-React · Tailwind CSS
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,prisma" alt="" /><br />
+  Node.js · Express.js · Prisma · Socket.IO · Zod · JWT
+</p>
 
-### Backend &amp; APIs
+<h3 align="center">Databases &amp; cloud services</h3>
 
-![Node.js and Express.js](https://skillicons.dev/icons?i=nodejs,express)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,firebase" alt="" /><br />
+  PostgreSQL · MongoDB · Firebase · Cloudinary · Resend
+</p>
 
-Node.js · Express.js
+<h3 align="center">Desktop, automation &amp; computer vision</h3>
 
-### Databases
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,qt,opencv" alt="" /><br />
+  Python · PyQt5 · OpenCV · NumPy · PyAutoGUI · Tesseract OCR
+</p>
 
-![PostgreSQL and MongoDB](https://skillicons.dev/icons?i=postgres,mongodb)
+<h3 align="center">Embedded systems &amp; IoT</h3>
 
-PostgreSQL · MongoDB
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,arduino" alt="" /><br />
+  C++ · Arduino · ESP32 · ESP32-CAM · PlatformIO · ArduinoJson
+</p>
 
-### DevOps &amp; infrastructure
+<h3 align="center">DevOps &amp; infrastructure</h3>
 
-![Git, GitHub, Docker, Linux, Ubuntu and GitHub Actions](https://skillicons.dev/icons?i=git,github,docker,linux,ubuntu,githubactions)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,ubuntu" alt="" /><br />
+  Git · GitHub · GitHub Actions · Docker · Linux · Ubuntu
+</p>
 
-Git · GitHub · Docker · Linux · Ubuntu · GitHub Actions
+<h3 align="center">Testing &amp; developer tools</h3>
 
-### AI development tools
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,npm" alt="" /><br />
+  VS Code · npm · ESLint · Prettier · pytest · pytest-cov
+</p>
 
-| Area | Tools |
-| :--- | :--- |
-| Coding assistance | OpenAI Codex · GitHub Copilot · OpenCode |
-| Research and debugging | OpenAI ChatGPT · Google Gemini · Claude · Grok |
+<h3 align="center">AI development tools</h3>
 
-### Design &amp; planning
+<p align="center">
+  <img src="https://img.shields.io/badge/OpenAI%20Codex-075966?style=flat-square" height="25" alt="OpenAI Codex" />
+  <img src="https://img.shields.io/badge/GitHub%20Copilot-493690?style=flat-square" height="25" alt="GitHub Copilot" />
+  <img src="https://img.shields.io/badge/OpenCode-234475?style=flat-square" height="25" alt="OpenCode" />
+</p>
 
-**Excalidraw** for sketching interfaces, mapping API requests, and working through how the pieces of an application fit together.
+<p align="center">
+  <img src="https://img.shields.io/badge/ChatGPT-075966?style=flat-square" height="25" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Gemini-493690?style=flat-square" height="25" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Claude-234475?style=flat-square" height="25" alt="Claude" />
+  <img src="https://img.shields.io/badge/Grok-573078?style=flat-square" height="25" alt="Grok" />
+</p>
+
+<h3 align="center">Design &amp; planning</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Excalidraw-075966?style=flat-square" height="25" alt="Excalidraw" />
+</p>
 
 ## Current focus
 
