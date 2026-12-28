@@ -2,10 +2,10 @@
   <img src="./zenncode.png" width="100%" alt="ZennCode" />
 </p>
 
-<h1 align="center">Fullstack Developer &nbsp;·&nbsp; OJT Intern</h1>
+<h1 align="center">Technology Developer</h1>
 
 <p align="center">
-  <strong>Web applications &nbsp; / &nbsp; Backend systems &nbsp; / &nbsp; Automation</strong>
+  <strong>Software &amp; Hardware Integrator</strong>
 </p>
 
 <p align="center">
@@ -18,9 +18,9 @@
 
 ## About me
 
-Hi, I’m **ZennCode**. I’m a fullstack developer and OJT intern who likes working across the whole application. I’m especially interested in what happens between a click in the browser and a change in the database.
+Hi, I’m **ZennCode**, a **Technology Developer** specializing in software and hardware integration. I work with ESP32 microcontrollers, write firmware in C++, and build the APIs and web applications that connect devices to people.
 
-A form submission is a good example. What happens if someone taps **Save** twice? What if the server saves the data but the connection drops before the response arrives? Those are the kinds of questions that draw me to API design, debugging, and software testing.
+I like following a sensor reading all the way from the board to the dashboard. Along the way, I think about what happens when a device loses its connection, how to handle readings that arrive twice, and how to show someone when the last update came in.
 
 ## GitHub activity
 
@@ -124,6 +124,7 @@ A form submission is a good example. What happens if someone taps **Save** twice
 
 | Area | What I’m learning |
 | :--- | :--- |
+| **Hardware integration** | Keep sensor data in sync when an ESP32 reconnects and flag stale readings on the dashboard. |
 | **Responsive interfaces** | Keep form inputs intact after a failed request and make the next step clear on small screens. |
 | **Backend reliability** | Validate incoming data and prevent duplicate writes when a client retries a request. |
 | **Testing &amp; debugging** | Reproduce a bug in a small test case, then keep the test to catch regressions. |
