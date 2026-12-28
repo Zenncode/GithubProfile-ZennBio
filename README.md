@@ -2,9 +2,10 @@
   <img src="./zenncode.png" width="100%" alt="ZennCode" />
 </p>
 
-<h1 align="center">Technology Developer</h1>
+<h1 align="center">Junior Software Fullstack Developer</h1>
 
 <p align="center">
+  <sub>{Technology Developer}</sub><br />
   <strong>Software &amp; Hardware Integrator</strong>
 </p>
 
@@ -18,7 +19,9 @@
 
 ## About me
 
-Hi, I’m **ZennCode**, a **Technology Developer** specializing in software and hardware integration. I build web applications, APIs, and automation tools that help different systems work together.
+Hi, I’m **ZennCode**, a **Junior Software Fullstack Developer** <sub>{Technology Developer}</sub>.
+
+I specialize in software and hardware integration. I build web applications, APIs, and automation tools that help different systems work together.
 
 I’m especially interested in real-time dashboards. When a connection drops, I want people to see when their data was last updated and pick up where they left off once they’re back online.
 
