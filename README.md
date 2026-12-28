@@ -101,10 +101,13 @@ I’m especially interested in real-time dashboards. When a connection drops, I 
 <h3 align="center">AI Tools</h3>
 
 <p align="center">
-  <img src="https://cdn.simpleicons.org/githubcopilot/8b83ed" width="46" height="46" alt="GitHub Copilot" />&nbsp;
-  <img src="https://cdn.simpleicons.org/opencode/888888" width="46" height="46" alt="OpenCode" />&nbsp;
-  <img src="https://cdn.simpleicons.org/googlegemini" width="46" height="46" alt="Gemini" />&nbsp;
-  <img src="https://cdn.simpleicons.org/claude" width="46" height="46" alt="Claude" />
+  <img src="./assets/ai/chatgpt.svg" width="46" height="46" alt="ChatGPT" title="ChatGPT" />&nbsp;
+  <img src="./assets/ai/codex.svg" width="46" height="46" alt="OpenAI Codex" title="OpenAI Codex" />&nbsp;
+  <img src="https://cdn.simpleicons.org/githubcopilot/8b83ed" width="46" height="46" alt="GitHub Copilot" title="GitHub Copilot" />&nbsp;
+  <img src="https://cdn.simpleicons.org/opencode/888888" width="46" height="46" alt="OpenCode" title="OpenCode" />&nbsp;
+  <img src="https://cdn.simpleicons.org/googlegemini" width="46" height="46" alt="Gemini" title="Gemini" />&nbsp;
+  <img src="https://cdn.simpleicons.org/claude" width="46" height="46" alt="Claude" title="Claude" />&nbsp;
+  <img src="./assets/ai/grok.svg" width="46" height="46" alt="Grok" title="Grok" />
 </p>
 
 ## Current focus
