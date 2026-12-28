@@ -98,16 +98,13 @@ I’m especially interested in real-time dashboards. When a connection drops, I 
   <img src="https://cdn.simpleicons.org/pytest" width="46" height="46" alt="pytest" />
 </p>
 
-<h3 align="center">AI Tools</h3>
+<h3 align="center">AI Providers</h3>
 
 <p align="center">
-  <img src="./assets/ai/chatgpt.svg" width="46" height="46" alt="ChatGPT" title="ChatGPT" />&nbsp;
-  <img src="./assets/ai/codex.svg" width="46" height="46" alt="OpenAI Codex" title="OpenAI Codex" />&nbsp;
-  <img src="https://cdn.simpleicons.org/githubcopilot/8b83ed" width="46" height="46" alt="GitHub Copilot" title="GitHub Copilot" />&nbsp;
-  <img src="https://cdn.simpleicons.org/opencode/888888" width="46" height="46" alt="OpenCode" title="OpenCode" />&nbsp;
-  <img src="https://cdn.simpleicons.org/googlegemini" width="46" height="46" alt="Gemini" title="Gemini" />&nbsp;
-  <img src="https://cdn.simpleicons.org/claude" width="46" height="46" alt="Claude" title="Claude" />&nbsp;
-  <img src="./assets/ai/grok.svg" width="46" height="46" alt="Grok" title="Grok" />
+  <img src="./assets/ai/openai.svg" width="46" height="46" alt="OpenAI" title="OpenAI" />&nbsp;
+  <img src="https://cdn.simpleicons.org/anthropic/CC785C" width="46" height="46" alt="Anthropic" title="Anthropic" />&nbsp;
+  <img src="https://cdn.simpleicons.org/google" width="46" height="46" alt="Google" title="Google" />&nbsp;
+  <img src="./assets/ai/xai.svg" width="46" height="46" alt="xAI" title="xAI" />
 </p>
 
 ## Current focus
