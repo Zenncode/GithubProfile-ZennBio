@@ -39,40 +39,66 @@ I’m especially interested in real-time dashboards. When a connection drops, I 
 
 ---
 
-<a name="tech-stack"></a>
+<h2 align="center">Tech Stack</h2>
+
+<h3 align="center">Languages &amp; Web Fundamentals</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,go,py,html,css" alt="TypeScript, JavaScript, Go, Python, HTML, CSS" />
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express,prisma" alt="React, Vite, Tailwind CSS, Node.js, Express.js, Prisma" />
-</p>
+<h3 align="center">Frontend</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,firebase,qt,opencv,vscode" alt="PostgreSQL, MongoDB, Firebase, Qt, OpenCV, VS Code" />
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind" alt="React, Vite, Tailwind CSS" />&nbsp;
+  <img src="https://cdn.simpleicons.org/reactrouter" width="46" height="46" alt="React Router" />&nbsp;
+  <img src="https://cdn.simpleicons.org/reactquery" width="46" height="46" alt="TanStack Query" />&nbsp;
+  <img src="https://cdn.simpleicons.org/shadcnui/9099b0" width="46" height="46" alt="shadcn/ui" />
 </p>
+
+<h3 align="center">Backend &amp; APIs</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,prisma" alt="Node.js, Express.js, Prisma" />&nbsp;
+  <img src="https://cdn.simpleicons.org/socketdotio/9099b0" width="46" height="46" alt="Socket.IO" />&nbsp;
+  <img src="https://cdn.simpleicons.org/zod" width="46" height="46" alt="Zod" />
+</p>
+
+<h3 align="center">Databases &amp; Cloud</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,firebase" alt="PostgreSQL, MongoDB, Firebase" />
+</p>
+
+<h3 align="center">Desktop &amp; Computer Vision</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=qt,opencv" alt="Qt, OpenCV" />&nbsp;
+  <img src="https://cdn.simpleicons.org/numpy" width="46" height="46" alt="NumPy" />
+</p>
+
+<h3 align="center">DevOps &amp; Infrastructure</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,ubuntu" alt="Git, GitHub, GitHub Actions, Docker, Linux, Ubuntu" />
 </p>
 
-<p align="center">
-  <img src="https://cdn.simpleicons.org/reactrouter" width="46" height="46" alt="React Router" />&nbsp;
-  <img src="https://cdn.simpleicons.org/reactquery" width="46" height="46" alt="TanStack Query" />&nbsp;
-  <img src="https://cdn.simpleicons.org/shadcnui/9099b0" width="46" height="46" alt="shadcn/ui" />&nbsp;
-  <img src="https://cdn.simpleicons.org/socketdotio/9099b0" width="46" height="46" alt="Socket.IO" />&nbsp;
-  <img src="https://cdn.simpleicons.org/zod" width="46" height="46" alt="Zod" />&nbsp;
-  <img src="https://cdn.simpleicons.org/numpy" width="46" height="46" alt="NumPy" />
-</p>
+<h3 align="center">Developer Tools &amp; Design</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=npm,pnpm" alt="npm, pnpm" />&nbsp;
-  <img src="https://cdn.simpleicons.org/eslint/9274ff" width="46" height="46" alt="ESLint" />&nbsp;
-  <img src="https://cdn.simpleicons.org/prettier" width="46" height="46" alt="Prettier" />&nbsp;
-  <img src="https://cdn.simpleicons.org/pytest" width="46" height="46" alt="pytest" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=vscode,npm,pnpm" alt="VS Code, npm, pnpm" />&nbsp;
   <img src="https://cdn.simpleicons.org/excalidraw" width="46" height="46" alt="Excalidraw" />
 </p>
+
+<h3 align="center">Testing &amp; Code Quality</h3>
+
+<p align="center">
+  <img src="https://cdn.simpleicons.org/eslint/9274ff" width="46" height="46" alt="ESLint" />&nbsp;
+  <img src="https://cdn.simpleicons.org/prettier" width="46" height="46" alt="Prettier" />&nbsp;
+  <img src="https://cdn.simpleicons.org/pytest" width="46" height="46" alt="pytest" />
+</p>
+
+<h3 align="center">AI Tools</h3>
 
 <p align="center">
   <img src="https://cdn.simpleicons.org/githubcopilot/8b83ed" width="46" height="46" alt="GitHub Copilot" />&nbsp;
