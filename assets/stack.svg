@@ -1,0 +1,59 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 230" width="960" height="230" role="img" aria-labelledby="title desc">
+  <title id="title">ZennCode’s fullstack toolkit</title>
+  <desc id="desc">React and Tailwind CSS, Node.js and Express.js, PostgreSQL and MongoDB, Docker and GitHub Actions.</desc>
+  <defs>
+    <linearGradient id="signal">
+      <stop stop-color="#00f5ff"/>
+      <stop offset="1" stop-color="#af53ff"/>
+    </linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1" fill="#283045"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="230" rx="18" fill="#080b13"/>
+  <rect width="960" height="106" rx="18" fill="url(#grid)"/>
+  <path d="M30 55H930" stroke="url(#signal)" stroke-width="2"/>
+  <g stroke="#252b3d" stroke-dasharray="4 5">
+    <path d="M240 97V205M480 97V205M720 97V205"/>
+  </g>
+  <g fill="#0b101d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(120 55)" stroke="#00f5ff">
+      <circle r="34"/>
+      <rect x="-17" y="-13" width="34" height="26" rx="4"/>
+      <path d="M-17-5H17M-6-5V13M-11-9H-10"/>
+    </g>
+    <g transform="translate(360 55)" stroke="#54c5ff">
+      <circle r="34"/>
+      <path d="M-10-9L-19 0L-10 9M10-9L19 0L10 9M4-14L-4 14"/>
+    </g>
+    <g transform="translate(600 55)" stroke="#948cff">
+      <circle r="34"/>
+      <ellipse cy="-11" rx="15" ry="6"/>
+      <path d="M-15-11V11C-15 19 15 19 15 11V-11M-15 0C-15 8 15 8 15 0" fill="none"/>
+    </g>
+    <g transform="translate(840 55)" stroke="#c275ff">
+      <circle r="34"/>
+      <path d="M0 5V-17M-9-8L0-17L9-8M-15 4V14H15V4"/>
+    </g>
+  </g>
+  <g text-anchor="middle" font-family="Arial, sans-serif">
+    <g font-size="16" font-weight="bold" letter-spacing="2">
+      <text x="120" y="121" fill="#00f5ff">INTERFACE</text>
+      <text x="360" y="121" fill="#54c5ff">API</text>
+      <text x="600" y="121" fill="#a49bff">DATA</text>
+      <text x="840" y="121" fill="#c275ff">DELIVERY</text>
+    </g>
+    <g fill="#f6f8ff" font-size="25" font-weight="bold">
+      <text x="120" y="160">React</text>
+      <text x="360" y="160">Node.js</text>
+      <text x="600" y="160">PostgreSQL</text>
+      <text x="840" y="160">Docker</text>
+    </g>
+    <g fill="#c4cbdf" font-size="22">
+      <text x="120" y="193">Tailwind CSS</text>
+      <text x="360" y="193">Express.js</text>
+      <text x="600" y="193">MongoDB</text>
+      <text x="840" y="193">GitHub Actions</text>
+    </g>
+  </g>
+</svg>

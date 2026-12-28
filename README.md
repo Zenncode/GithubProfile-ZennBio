@@ -1,101 +1,41 @@
-::: {align="center"}
-`<img src="./zenncode_banner.png" alt="ZENNCODE banner" width="100%" />`{=html}
+﻿<p align="center">
+  <img src="./zenncode.png" width="100%" alt="ZennCode" />
+</p>
 
-# ZENNCODE
+<h1 align="center">Fullstack Developer &nbsp;·&nbsp; OJT Intern</h1>
 
-**Fullstack Developer \| OJT Intern**
+<p align="center">
+  I’m ZennCode. I build web applications, from the forms people fill out<br />
+  to the APIs and databases that handle their requests.
+</p>
 
-Building practical, scalable, and user-focused software.
-:::
+<p align="center">
+  <a href="https://github.com/Zenncode?tab=repositories"><strong>Browse my repositories ↗</strong></a>
+  &nbsp;&nbsp; / &nbsp;&nbsp;
+  <a href="https://github.com/Zenncode"><strong>View my profile ↗</strong></a>
+</p>
 
-------------------------------------------------------------------------
+## My stack
 
-## About Me
+<img src="./assets/stack.svg" width="100%" alt="Interface — React and Tailwind CSS. API — Node.js and Express.js. Data — PostgreSQL and MongoDB. Delivery — Docker and GitHub Actions." />
 
-I'm ZennCode, a fullstack developer focused on building web
-applications, exploring modern development tools, and improving software
-quality through clean implementation and continuous learning.
+| Layer | Tools I use |
+| :--- | :--- |
+| **Languages** | TypeScript, JavaScript, Go, HTML, CSS |
+| **Development** | Git, GitHub, Linux, Ubuntu |
+| **Design & planning** | Excalidraw |
 
--   Fullstack development
--   Backend systems and API development
--   Responsive user interfaces
--   Software testing, debugging, and optimization
--   Infrastructure, automation, and deployment
+<details>
+  <summary><strong>AI tools I’m exploring</strong></summary>
 
-## Tech Stack
+  I want to see where AI can help me trace bugs, compare implementations, and spot missing test cases.
 
-### Languages
+  - **Coding tools** — OpenAI Codex, GitHub Copilot, OpenCode
+  - **Assistants** — ChatGPT, Claude, Gemini, Grok
+</details>
 
--   TypeScript
--   JavaScript
--   Go
--   HTML
--   CSS
+## My learning goals
 
-### Frontend
-
--   React
--   Tailwind CSS
-
-### Backend
-
--   Node.js
--   Express.js
-
-### Database
-
--   PostgreSQL
--   MongoDB
-
-### DevOps and Infrastructure
-
--   Git
--   GitHub
--   Docker
--   Linux
--   Ubuntu
--   GitHub Actions
-
-### AI Development Tools
-
--   OpenAI ChatGPT
--   GitHub Copilot
--   Google Gemini
--   Claude
--   Grok
--   OpenAI Codex
--   OpenCode
-
-### Design and Planning
-
--   Excalidraw
-
-## GitHub
-
-::: {align="center"}
-```{=html}
-<!-- Replace YOUR_GITHUB_USERNAME with your exact GitHub username. -->
-```
-`<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics" />`{=html}
-
-`<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true" alt="Most used languages" />`{=html}
-
-`<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true" alt="GitHub contribution streak" />`{=html}
-:::
-
-## Current Focus
-
--   Developing and improving fullstack applications
--   Building reliable backend services and APIs
--   Learning infrastructure automation and deployment workflows
--   Improving application performance, usability, and maintainability
--   Exploring AI-assisted software engineering
-
-------------------------------------------------------------------------
-
-::: {align="center"}
-*"Great software is built through continuous learning, thoughtful
-engineering, and attention to detail."*
-
-**ZENNCODE**
-:::
+- **Interface design** — Make forms easier to use on small screens and give people clear feedback when a request fails.
+- **API reliability** — Test how backend services handle invalid input and unexpected errors.
+- **Deployment** — Package applications with Docker and automate checks with GitHub Actions.
